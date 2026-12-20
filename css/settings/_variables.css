@@ -93,6 +93,7 @@
 /* ──>>>>>>>>>>>>>>>>>>>── */
 
   /* ── Layout ── */
+  --header-height: 62px;
   --max-width: 1100px;
   --max-width-sm: 900px;
   --max-width-xs: 700px;

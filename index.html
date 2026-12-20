@@ -88,7 +88,7 @@
             <div class="avatar-ring"></div>
             <img src="res/profile2.jpg" alt="Jhon Lloyd T. Cruz" class="avatar-img" />
             <div class="avatar-status">
-              <span class="avatar-status__dot" aria-hidden="true"></span> JL_TC
+              <span class="avatar-status__dot" aria-hidden="true"></span> JLTC
             </div>
           </div>
         </div>
@@ -152,70 +152,59 @@
         <div class="section-divider reveal"></div>
         <div class="skills-dual reveal">
 
-          <!-- Left: Core skill bars -->
+          <!-- Left: Core capabilities -->
           <div class="skills-panel">
             <div class="skills-panel__header">
               <span class="skills-panel__title">Core Capabilities</span>
               <span class="skills-panel__badge">SYS.CORE</span>
             </div>
-            <div class="skills-bars">
-              <div class="skill-row">
-                <div class="skill-row-top">
-                  <span class="skill-name">Web Development</span>
-                  <span class="skill-pct">85%</span>
+            <ul class="capabilities-list">
+              <li class="capability-item">
+                <span class="capability-item__icon" aria-hidden="true"><i class="fas fa-globe"></i></span>
+                <div class="capability-item__content">
+                  <span class="capability-item__name">Web Development</span>
+                  <span class="capability-item__desc">Full-stack apps, REST APIs, and responsive UI</span>
                 </div>
-                <div class="skill-bar-track">
-                  <div class="skill-bar-fill" data-pct="85"></div>
+              </li>
+              <li class="capability-item">
+                <span class="capability-item__icon" aria-hidden="true"><i
+                    class="fas fa-mobile-screen-button"></i></span>
+                <div class="capability-item__content">
+                  <span class="capability-item__name">Mobile App Development</span>
+                  <span class="capability-item__desc">Android applications with Java &amp; Flutter</span>
                 </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-row-top">
-                  <span class="skill-name">Mobile App Development</span>
-                  <span class="skill-pct">78%</span>
+              </li>
+              <li class="capability-item">
+                <span class="capability-item__icon" aria-hidden="true"><i class="fas fa-layer-group"></i></span>
+                <div class="capability-item__content">
+                  <span class="capability-item__name">Software Development</span>
+                  <span class="capability-item__desc">Desktop &amp; institutional management systems</span>
                 </div>
-                <div class="skill-bar-track">
-                  <div class="skill-bar-fill" data-pct="78"></div>
+              </li>
+              <li class="capability-item">
+                <span class="capability-item__icon" aria-hidden="true"><i class="fas fa-terminal"></i></span>
+                <div class="capability-item__content">
+                  <span class="capability-item__name">Console-Based Development</span>
+                  <span class="capability-item__desc">CLI tools, logic systems, and C/Java utilities</span>
                 </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-row-top">
-                  <span class="skill-name">Software Development</span>
-                  <span class="skill-pct">80%</span>
+              </li>
+              <li class="capability-item">
+                <span class="capability-item__icon" aria-hidden="true"><i class="fas fa-microchip"></i></span>
+                <div class="capability-item__content">
+                  <span class="capability-item__name">Computer Systems Servicing</span>
+                  <span class="capability-item__desc">Hardware diagnostics, upgrades &amp; troubleshooting</span>
                 </div>
-                <div class="skill-bar-track">
-                  <div class="skill-bar-fill" data-pct="80"></div>
+                <span class="capability-item__tag">80-hr immersion</span>
+              </li>
+              <li class="capability-item">
+                <span class="capability-item__icon" aria-hidden="true"><i class="fas fa-shield-halved"></i></span>
+                <div class="capability-item__content">
+                  <span class="capability-item__name">Ethical Hacking</span>
+                  <span class="capability-item__desc">Security fundamentals &amp; vulnerability awareness</span>
                 </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-row-top">
-                  <span class="skill-name">Console-Based Dev</span>
-                  <span class="skill-pct">88%</span>
-                </div>
-                <div class="skill-bar-track">
-                  <div class="skill-bar-fill" data-pct="88"></div>
-                </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-row-top">
-                  <span class="skill-name">Computer Sys Servicing</span>
-                  <span class="skill-pct">75%</span>
-                </div>
-                <div class="skill-bar-track">
-                  <div class="skill-bar-fill" data-pct="75"></div>
-                </div>
-                <div class="skill-note">[80-hr immersion]</div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-row-top">
-                  <span class="skill-name">Ethical Hacking</span>
-                  <span class="skill-pct">60%</span>
-                </div>
-                <div class="skill-bar-track">
-                  <div class="skill-bar-fill" data-pct="60"></div>
-                </div>
-                <div class="skill-note">[Beginner-Intermediate]</div>
-              </div>
-            </div>
+                <span class="capability-item__tag">Beginner–Int.</span>
+              </li>
+            </ul>
           </div>
 
           <!-- Right: Languages & Frameworks grid -->
@@ -261,72 +250,86 @@
         <div class="stacks-grid reveal">
 
           <!-- MERN -->
-          <div class="stack-card">
-            <div class="stack-card__header">
-              <span class="stack-card__name">MERN Stack</span>
-              <span class="stack-card__id">#01</span>
+          <article class="stack-card">
+            <div class="stack-card__top">
+              <div>
+                <h3 class="stack-card__name">MERN Stack</h3>
+                <p class="stack-card__desc">Flexible JavaScript stack for rapid web development.</p>
+              </div>
+              <span class="stack-card__id">01</span>
             </div>
             <ul class="stack-list">
-              <li><span class="stack-letter">M</span>
-                <div>
-                  <div class="stack-tech">MongoDB</div>
-                  <div class="stack-role">NoSQL</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">M</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">MongoDB</span>
+                  <span class="stack-role">NoSQL DB</span>
                 </div>
               </li>
-              <li><span class="stack-letter">E</span>
-                <div>
-                  <div class="stack-tech">Express.js</div>
-                  <div class="stack-role">Backend</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">E</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">Express.js</span>
+                  <span class="stack-role">Backend API</span>
                 </div>
               </li>
-              <li><span class="stack-letter">R</span>
-                <div>
-                  <div class="stack-tech">React</div>
-                  <div class="stack-role">Frontend</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">R</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">React</span>
+                  <span class="stack-role">Frontend UI</span>
                 </div>
               </li>
-              <li><span class="stack-letter">N</span>
-                <div>
-                  <div class="stack-tech">Node.js</div>
-                  <div class="stack-role">Runtime</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">N</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">Node.js</span>
+                  <span class="stack-role">Runtime</span>
                 </div>
               </li>
             </ul>
-          </div>
+          </article>
 
           <!-- PNRN -->
-          <div class="stack-card">
-            <div class="stack-card__header">
-              <span class="stack-card__name">PNRN Stack</span>
-              <span class="stack-card__id">#02</span>
+          <article class="stack-card">
+            <div class="stack-card__top">
+              <div>
+                <h3 class="stack-card__name">PNRN Stack</h3>
+                <p class="stack-card__desc">Structured architecture with relational data integrity.</p>
+              </div>
+              <span class="stack-card__id">02</span>
             </div>
             <ul class="stack-list">
-              <li><span class="stack-letter">P</span>
-                <div>
-                  <div class="stack-tech">PostgreSQL</div>
-                  <div class="stack-role">Relational</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">P</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">PostgreSQL</span>
+                  <span class="stack-role">Relational DB</span>
                 </div>
               </li>
-              <li><span class="stack-letter">N</span>
-                <div>
-                  <div class="stack-tech">NestJS</div>
-                  <div class="stack-role">Backend</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">N</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">NestJS</span>
+                  <span class="stack-role">Backend API</span>
                 </div>
               </li>
-              <li><span class="stack-letter">R</span>
-                <div>
-                  <div class="stack-tech">React</div>
-                  <div class="stack-role">Frontend</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">R</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">React</span>
+                  <span class="stack-role">Frontend UI</span>
                 </div>
               </li>
-              <li><span class="stack-letter">N</span>
-                <div>
-                  <div class="stack-tech">Node.js</div>
-                  <div class="stack-role">Runtime</div>
+              <li class="stack-item">
+                <span class="stack-letter" aria-hidden="true">N</span>
+                <div class="stack-item__info">
+                  <span class="stack-tech">Node.js</span>
+                  <span class="stack-role">Runtime</span>
                 </div>
               </li>
             </ul>
-          </div>
+          </article>
 
         </div>
       </div>

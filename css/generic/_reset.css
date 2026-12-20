@@ -13,7 +13,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 84px;
+  scroll-padding-top: calc(var(--header-height, 62px) + 1rem);
 }
 
 @media (prefers-reduced-motion: reduce) {

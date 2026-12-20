@@ -6,7 +6,7 @@
 /* ── Tablet / Small Desktop Overrides (max-width: 900px) ── */
 @media (max-width: 900px) {
   .nav {
-    padding: 1rem var(--space-xl);
+    padding: 0.7rem var(--space-lg);
   }
 
   .nav-links {
@@ -33,7 +33,7 @@
 
   #hero {
     min-height: auto;
-    padding: calc(var(--header-height, 68px) + var(--space-xl)) 0 var(--space-xl);
+    padding: calc(var(--header-height, 62px) + 0.5rem) 0 1.25rem;
   }
 
   .hero-inner {
@@ -164,7 +164,8 @@
 /* ── Small Mobile Screens Overrides (max-width: 480px) ── */
 @media (max-width: 480px) {
   .nav {
-    padding: 0.9rem 1.2rem;
+    min-height: 58px;
+    padding: 0.65rem 1.1rem;
   }
 
   .nav-logo {
@@ -177,7 +178,7 @@
   }
 
   #hero {
-    padding: calc(var(--header-height, 64px) + var(--space-lg)) 0 var(--space-lg);
+    padding: calc(58px + 0.35rem) 0 1rem;
     min-height: auto;
   }
 

@@ -20,8 +20,9 @@
   position: fixed;
   top: 0;
   width: 100%;
+  min-height: var(--header-height);
   z-index: var(--z-nav);
-  padding: 0.85rem var(--space-xl);
+  padding: 0.7rem var(--space-xl);
   display: flex;
   align-items: center;
   justify-content: space-between;
