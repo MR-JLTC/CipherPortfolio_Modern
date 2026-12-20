@@ -6,9 +6,9 @@
   <meta name="viewport"
     content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>JL</title>
-  <link rel="icon" type="image/png" href="res/circle_logo.png" />
-  <link rel="icon" type="image/png" media="(prefers-color-scheme: light)" href="res/circle_logo.png" />
-  <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="res/circle_logo.png" />
+  <link rel="icon" type="image/png" href="res/circle_logo2.png" />
+  <link rel="icon" type="image/png" media="(prefers-color-scheme: light)" href="res/circle_logo2.png" />
+  <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="res/circle_logo2.png" />
   <meta name="description"
     content="Portfolio of Jhon Lloyd T. Cruz — Full Stack Developer specializing in web, mobile, and secure software development." />
   <meta property="og:title" content="JL | Full Stack Developer Portfolio" />
@@ -22,7 +22,8 @@
   <link rel="stylesheet" href="css/main.css" />
   <link rel="stylesheet" href="css/components/_section-card.css" />
   <link rel="stylesheet" href="css/components/_repair-records.css" />
-  <!-- Icons -->
+  <!-- Icons -->\
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css"
     rel="stylesheet" />
@@ -36,9 +37,8 @@
   <!-- NAV -->
   <nav id="navbar" class="nav" aria-label="Primary">
     <a href="#hero" class="nav-logo">
-      <img src="res/logo_favicon.png" alt="Mr. Cipher Logo" class="nav-logo__img" />
-      <span class="nav-logo__text"><span class="nav-logo__gt">&gt;_</span> mr.loyd<span
-          class="nav-logo__cursor">_</span></span>
+      <img src="res/logo2.png" alt="Mr. Cipher Logo" class="nav-logo__img" />
+      <span class="nav-logo__text"><span class="nav-logo__gt">&gt;_</span> mr.loyd</span>
     </a>
     <ul class="nav-links" id="nav-links">
       <li><a href="#about">about</a></li>
@@ -72,8 +72,10 @@
             &gt; <span id="typing-text"></span><span class="cursor" aria-hidden="true"></span>
           </p>
           <p class="hero-desc">
-            Equipped with a Computer Science foundation from Bohol Island State University – Calape Campus, focused on
-            full-stack development and cybersecurity to build secure, reliable, and scalable digital systems.
+            I build, fix, and explain technology. From tracing incidents to their root cause with SQL,
+            to diagnosing hardware and software issues, to leading a development team,
+            I'm most at home where problem-solving meets people.
+            I care about clear documentation and fixes that keep problems from coming back.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn--primary"><i class="fa fa-terminal" aria-hidden="true"></i> View
@@ -340,83 +342,102 @@
               aria-hidden="true"></i></a>
         </div>
         <div class="section-divider reveal"></div>
+
         <div class="services-grid reveal">
           <!-- Service 1: Development -->
-          <div class="service-card">
-            <div class="service-card__header">
-              <span class="service-card__module">DEV // SYSTEMS</span>
-              <span class="service-card__badge service-card__badge--active">ACTIVE</span>
-            </div>
-            <div class="service-card__icon-wrap">
-              <i class="fas fa-code service-card__icon" aria-hidden="true"></i>
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__index">01</span>
+              <span class="service-card__icon-box" aria-hidden="true">
+                <i class="fas fa-code"></i>
+              </span>
             </div>
             <h3 class="service-card__title">Custom System Development</h3>
+            <p class="service-card__summary">End-to-end software tailored for web, desktop, mobile, and academic
+              systems.</p>
             <ul class="service-card__list">
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Web applications</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Desktop software</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Database systems</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Mobile applications</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Thesis/Capstone Projects</li>
+              <li>Web applications</li>
+              <li>Desktop software</li>
+              <li>Database systems</li>
+              <li>Mobile applications</li>
+              <li>Thesis / Capstone projects</li>
             </ul>
-            <div class="service-card__footer">
-              <span class="service-card__status"><span class="service-card__status-dot" aria-hidden="true"></span>
-                Available</span>
+            <div class="service-card__meta">
+              <span class="service-card__availability">
+                <span class="service-card__dot" aria-hidden="true"></span>
+                Open for projects
+              </span>
+              <a href="#contact" class="service-card__cta">Inquire <i class="fas fa-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
-          </div>
+          </article>
 
           <!-- Service 2: Computer Services -->
-          <div class="service-card">
-            <div class="service-card__header">
-              <span class="service-card__module">OPS // HARDWARE</span>
-              <span class="service-card__badge service-card__badge--active">ACTIVE</span>
-            </div>
-            <div class="service-card__icon-wrap">
-              <i class="fas fa-shield-alt service-card__icon" aria-hidden="true"></i>
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__index">02</span>
+              <span class="service-card__icon-box" aria-hidden="true">
+                <i class="fas fa-microchip"></i>
+              </span>
             </div>
             <h3 class="service-card__title">Computer Services</h3>
+            <p class="service-card__summary">Practical hardware upgrades, diagnostics, and reliable system
+              troubleshooting.</p>
             <ul class="service-card__list">
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Laptop/PC Reformat</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Laptop/PC RAM Upgrade</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Laptop/PC Storage Upgrade</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Computer setup and troubleshooting</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Software installation and updates</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Hardware diagnostics and repair</li>
+              <li>Laptop &amp; PC reformat</li>
+              <li>RAM upgrades</li>
+              <li>SSD / Storage upgrades</li>
+              <li>Setup &amp; troubleshooting</li>
+              <li>Software installation &amp; updates</li>
+              <li>Hardware diagnostics &amp; repair</li>
             </ul>
-            <div class="service-card__footer">
-              <span class="service-card__status"><span class="service-card__status-dot" aria-hidden="true"></span>
-                Available</span>
+            <div class="service-card__meta">
+              <span class="service-card__availability">
+                <span class="service-card__dot" aria-hidden="true"></span>
+                Available
+              </span>
+              <a href="#repair-records" class="service-card__cta">Records <i class="fas fa-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
-          </div>
+          </article>
 
           <!-- Service 3: Software Licenses -->
-          <div class="service-card">
-            <div class="service-card__header">
-              <span class="service-card__module">SYS // LICENSES</span>
-              <span class="service-card__badge service-card__badge--active">ACTIVE</span>
+          <article class="service-card">
+            <div class="service-card__top">
+              <span class="service-card__index">03</span>
+              <span class="service-card__icon-box" aria-hidden="true">
+                <i class="fas fa-key"></i>
+              </span>
             </div>
-            <div class="service-card__icon-wrap">
-              <i class="fas fa-cogs service-card__icon" aria-hidden="true"></i>
-            </div>
-            <h3 class="service-card__title">Software Installation &amp; Licenses</h3>
+            <h3 class="service-card__title">Software &amp; Licenses</h3>
+            <p class="service-card__summary">Clean OS installations, productivity suites, and lifetime license setups.
+            </p>
             <ul class="service-card__list">
-              <li data-page="services/windows_os.html"><a href="services/windows_os.html"
-                  class="service-card__link"><span class="service-card__prompt" aria-hidden="true">▸</span> Operating
-                  Systems (Windows, Linux) <i class="fas fa-arrow-up-right-from-square service-card__ext"
-                    aria-hidden="true"></i></a></li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Productivity Software (Microsoft
-                Office, Adobe Suite)</li>
-              <li data-page="services/ms_office_license.html"><a href="services/ms_office_license.html"
-                  class="service-card__link"><span class="service-card__prompt" aria-hidden="true">▸</span> MS Office
-                  Lifetime Licenses <i class="fas fa-arrow-up-right-from-square service-card__ext"
-                    aria-hidden="true"></i></a></li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Adobe Creative Suite Licenses</li>
-              <li><span class="service-card__prompt" aria-hidden="true">▸</span> Games</li>
+              <li class="service-card__item--link" data-page="services/windows_os.html">
+                <a href="services/windows_os.html" class="service-card__link">
+                  <span>Operating Systems (Windows, Linux)</span>
+                  <i class="fas fa-arrow-up-right-from-square service-card__ext" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>Productivity Software (Office, Adobe)</li>
+              <li class="service-card__item--link" data-page="services/ms_office_license.html">
+                <a href="services/ms_office_license.html" class="service-card__link">
+                  <span>MS Office Lifetime Licenses</span>
+                  <i class="fas fa-arrow-up-right-from-square service-card__ext" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>Adobe Creative Suite Licenses</li>
+              <li>PC Games installation</li>
             </ul>
-            <div class="service-card__footer">
-              <span class="service-card__status"><span class="service-card__status-dot" aria-hidden="true"></span>
-                Available</span>
+            <div class="service-card__meta">
+              <span class="service-card__availability">
+                <span class="service-card__dot" aria-hidden="true"></span>
+                Available
+              </span>
+              <a href="#contact" class="service-card__cta">Inquire <i class="fas fa-arrow-right"
+                  aria-hidden="true"></i></a>
             </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
@@ -425,47 +446,43 @@
     <section id="repair-records">
       <div class="section-wrap">
         <p class="section-label reveal">repair_logs</p>
-        <h2 class="section-title reveal">Service Records</h2>
+        <div class="section-header-row reveal">
+          <h2 class="section-title">Service Records</h2>
+          <span class="rr-badge" id="rr-count-badge" style="display:none;"></span>
+        </div>
         <div class="section-divider reveal"></div>
 
-        <div class="section-card reveal" id="repair-records-section">
-          <div class="section-card__header">
-            ▸ repair_records.db
-            <span class="rr-badge" id="rr-count-badge" style="display:none;"></span>
-          </div>
-          <div class="section-card__body">
-
-            <!-- Filter bar -->
-            <div class="rr-filters" id="rr-filters" style="display:none;">
-              <div class="rr-search-wrap">
-                <i class="bi bi-search rr-search-icon"></i>
-                <!-- <input id="rr-search" class="rr-search" type="text" placeholder="Search by customer, device or issue..."
+        <div class="rr-panel reveal" id="repair-records-section">
+          <!-- Filter bar -->
+          <div class="rr-filters" id="rr-filters" style="display:none;">
+            <div class="rr-search-wrap">
+              <i class="bi bi-search rr-search-icon" aria-hidden="true"></i>
+              <!-- <input id="rr-search" class="rr-search" type="text" placeholder="Search by customer, device or issue..."
                 oninput="filterRepairRecords()" /> -->
-                <input id="rr-search" class="rr-search" type="text" placeholder="This feature is under development..."
-                  oninput="filterRepairRecords()" disabled />
-              </div>
-              <select id="rr-status-filter" class="rr-select" onchange="filterRepairRecords()">
-                <option value="">All Status</option>
-                <option value="Pending">Pending</option>
-                <option value="In Progress">In Progress</option>
-                <option value="Completed">Completed</option>
-                <option value="Cancelled">Cancelled</option>
-              </select>
+              <input id="rr-search" class="rr-search" type="text" placeholder="Search coming soon..."
+                oninput="filterRepairRecords()" aria-label="Search service records" disabled />
             </div>
+            <select id="rr-status-filter" class="rr-select" aria-label="Filter records by status"
+              onchange="filterRepairRecords()">
+              <option value="">All Status</option>
+              <option value="Pending">Pending</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </div>
 
-            <!-- Record grid -->
-            <div class="rr-grid" id="rr-grid">
-              <!-- Skeleton loaders shown while fetching -->
-              <div class="rr-skeleton" id="rr-loading">
-                <div class="rr-skeleton__card"></div>
-                <div class="rr-skeleton__card"></div>
-                <div class="rr-skeleton__card"></div>
-              </div>
-              <p class="rr-empty" id="rr-empty" style="display:none;">
-                <i class="bi bi-inbox"></i> No repair records found.
-              </p>
+          <!-- Record grid -->
+          <div class="rr-grid" id="rr-grid">
+            <!-- Skeleton loaders shown while fetching -->
+            <div class="rr-skeleton" id="rr-loading">
+              <div class="rr-skeleton__card"></div>
+              <div class="rr-skeleton__card"></div>
+              <div class="rr-skeleton__card"></div>
             </div>
-
+            <p class="rr-empty" id="rr-empty" style="display:none;">
+              <i class="bi bi-inbox" aria-hidden="true"></i> No repair records found.
+            </p>
           </div>
         </div>
       </div>
@@ -528,9 +545,11 @@
 
     <div id="image-viewer" class="image-viewer" role="dialog" aria-modal="true" aria-label="Screenshot preview">
       <button type="button" class="image-viewer-close" aria-label="Close image preview">&times;</button>
-      <button type="button" class="image-viewer-nav prev" id="image-viewer-prev" aria-label="Previous image"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+      <button type="button" class="image-viewer-nav prev" id="image-viewer-prev" aria-label="Previous image"><i
+          class="fas fa-chevron-left" aria-hidden="true"></i></button>
       <img id="image-viewer-img" src="" alt="Fullscreen preview">
-      <button type="button" class="image-viewer-nav next" id="image-viewer-next" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+      <button type="button" class="image-viewer-nav next" id="image-viewer-next" aria-label="Next image"><i
+          class="fas fa-chevron-right" aria-hidden="true"></i></button>
     </div>
 
     <!-- PROJECTS -->

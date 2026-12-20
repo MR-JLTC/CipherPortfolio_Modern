@@ -115,6 +115,7 @@
   line-height: 1.65;
   margin-bottom: var(--space-lg);
   max-width: 520px;
+  text-align: justify;
 }
 
 /* ── Actions ── */

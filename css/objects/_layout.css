@@ -21,7 +21,7 @@
 }
 
 .section-label {
-  display: inline-flex;
+  /* display: inline-flex; */
   align-items: center;
   gap: 0.55rem;
   font-family: var(--font-mono);
